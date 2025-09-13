@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment-example.html</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        color: rgb(224, 225, 230);
+        min-height: 100vh;
+      }
+
+      .pinkCode {
+        color: rgb(230, 133, 181);
+        font-size: 14px;
+      }
+
+      /* Responsive Masonry Grid */
+      .masonry-grid {
+        column-count: 1;
+        column-gap: 15px;
+        break-inside: avoid;
+      }
+
+      @media (min-width: 756px) {
+        .masonry-grid {
+          column-count: 2;
+        }
+      }
+
+      @media (min-width: 1200px) {
+        .masonry-grid {
+          column-count: 3;
+        }
+      }
+
+      .col-sm-6.col-md-4.masonry-card {
+        border: 1px solid rgba(255, 255, 255, 0.15);
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      class="container"
+      style="
+        background-color: rgb(39, 42, 45);
+        min-height: 100vh;
+        padding-left: 120px;
+        padding-right: 120px;
+      "
+    >
+      <div class="box">
+        <div class="header" style="padding-top: 20px">
+          <h1
+            class="header-title"
+            style="margin-top: 40px; margin-bottom: 8px; font-size: 2.5rem"
+          >
+            Bootstrap and Masonry
+          </h1>
+
+          <div
+            class="header-description"
+            style="display: flex; font-size: 20px; flex-direction: column"
+          >
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                flex-wrap: wrap;
+                font-size: 20px;
+              "
+            >
+              <p class="lead" style="margin: 0">Integrate</p>
+              &nbsp;
+              <a
+                href="https://masonry-desandro.com/"
+                style="color: rgb(110, 168, 254)"
+                >Masonry.
+              </a>
+              &nbsp;
+              <p style="margin: 0">
+                with the Bootstrap grid system and cards component.
+              </p>
+            </div>
+
+            <div style="margin-top: 10px">
+              <p style="margin: 0; font-size: 16px">
+                Masonry is not included in Bootstrap. Add it by including the
+                JavaScript plugin manually, or using a CDN like so:
+              </p>
+            </div>
+
+            <div style="overflow-x: auto; margin: 0; padding: 0">
+              <pre
+                style="
+                  margin: 0;
+                  padding: 0;
+                  white-space: pre;
+                  overflow-x: auto;
+                "
+              >
+                <code style="font-size: 14px; display: block; margin: 0; padding: 0;">
+&lt;script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha384-GNFwBvfVxBkLMJpYMOABq3c+d3KnQxudP/mGPkzpZSTYykLBNsZEnG2D9G/X/+7D" crossorigin="anonymous" async&gt;&lt;/script&gt;
+                </code>
+              </pre>
+            </div>
+
+            <div style="margin-bottom: 30px">
+              <p style="margin: 0; font-size: 16px">
+                By adding
+                <code class="pinkCode"
+                  >data-masonry='{"percentPosition": true }'</code
+                >
+                to the
+                <code class="pinkCode"> .row</code>
+                wrapper, we can combine the powers of Bootstrap's responsive
+                grid and Masonry's positioning.
+              </p>
+            </div>
+
+            <hr
+              style="
+                border: none;
+                height: 1px;
+                background-color: rgb(222, 226, 230);
+                margin: 20px 0;
+                opacity: 0.25;
+              "
+            />
+          </div>
+        </div>
+
+        <div class="content" style="margin-top: 20px; padding-bottom: 80px">
+          <div
+            class="row masonry-grid"
+            data-masonry='{"percentPosition": true }'
+            style="position: relative"
+          >
+            <div
+              class="col-sm-6 col-md-4 masonry-card"
+              style="
+                background-color: rgb(45, 48, 51);
+                border-radius: 8px;
+                margin-bottom: 15px;
+                break-inside: avoid;
+                display: inline-block;
+                width: 100%;
+                overflow: hidden;
+              "
+            >
+              <div
+                style="
+                  background-color: rgb(108, 117, 125);
+                  height: 200px;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  color: white;
+                  font-size: 1.125rem;
+                "
+              >
+                Image cap
+              </div>
+              <div style="padding: 20px">
+                <h5
+                  style="
+                    color: white;
+                    margin: 0 0 10px 0;
+                    font-size: 1.25rem;
+                    font-weight: bold;
+                  "
+                >
+                  Card title that wraps to a new line
+                </h5>
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 0.875rem;
+                    color: rgb(222, 226, 230);
+                    line-height: 1.5;
+                  "
+                >
+                  This is a longer card with supporting text below as a natural
+                  lead-in to additional content. This content is a little bit
+                  longer.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="col-sm-6 col-md-4 masonry-card"
+              style="
+                background-color: rgb(45, 48, 51);
+                border-radius: 8px;
+                margin-bottom: 15px;
+                break-inside: avoid;
+                display: inline-block;
+                width: 100%;
+                overflow: hidden;
+              "
+            >
+              <div
+                style="
+                  background-color: rgb(108, 117, 125);
+                  height: 260px;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  color: white;
+                  font-size: 1.125rem;
+                "
+              >
+                Card image
+              </div>
+            </div>
+
+            <div
+              class="col-sm-6 col-md-4 masonry-card"
+              style="
+                background-color: rgb(45, 48, 51);
+                border-radius: 8px;
+                margin-bottom: 15px;
+                break-inside: avoid;
+                display: inline-block;
+                width: 100%;
+                overflow: hidden;
+              "
+            >
+              <div style="padding: 20px">
+                <blockquote style="margin: 0; padding: 0; border: none">
+                  <p
+                    style="
+                      margin: 0 0 10px 0;
+                      font-size: 14px;
+                      color: rgb(222, 226, 230);
+                      line-height: 1.5;
+                      font-size: 1.25rem;
+                    "
+                  >
+                    A well-known quote, contained in a blockquote element.
+                  </p>
+                  <footer
+                    style="font-size: 0.875rem; color: rgb(108, 117, 125)"
+                  >
+                    — Someone famous in <cite>Source Title</cite>
+                  </footer>
+                </blockquote>
+              </div>
+            </div>
+
+            <div
+              class="col-sm-6 col-md-4 masonry-card"
+              style="
+                background-color: rgb(13, 110, 253);
+                border-radius: 8px;
+                margin-bottom: 15px;
+                break-inside: avoid;
+                display: inline-block;
+                width: 100%;
+                overflow: hidden;
+                text-align: center;
+              "
+            >
+              <div style="padding: 20px">
+                <blockquote style="margin: 0; padding: 0; border: none">
+                  <p
+                    style="
+                      margin: 0 0 10px 0;
+                      font-size: 14px;
+                      color: white;
+                      line-height: 1.5;
+                      font-size: 1.25rem;
+                    "
+                  >
+                    A well-known quote, contained in a blockquote element.
+                  </p>
+                  <footer
+                    style="font-size: 0.875rem; color: rgba(255, 255, 255, 0.7)"
+                  >
+                    — Someone famous in <cite>Source Title</cite>
+                  </footer>
+                </blockquote>
+              </div>
+            </div>
+
+            <div
+              class="col-sm-6 col-md-4 masonry-card"
+              style="
+                background-color: rgb(45, 48, 51);
+                border-radius: 8px;
+                margin-bottom: 15px;
+                break-inside: avoid;
+                display: inline-block;
+                width: 100%;
+                overflow: hidden;
+                text-align: center;
+              "
+            >
+              <div style="padding: 20px">
+                <h5
+                  style="
+                    color: white;
+                    margin: 0 0 10px 0;
+                    font-size: 1.25rem;
+                    font-weight: bold;
+                  "
+                >
+                  Card title
+                </h5>
+                <p
+                  style="
+                    margin: 0 0 10px 0;
+                    font-size: 0.875rem;
+                    color: rgb(222, 226, 230);
+                    line-height: 1.5;
+                  "
+                >
+                  This card has a regular title and short paragraph of text
+                  below it.
+                </p>
+                <small style="color: rgb(108, 117, 125); font-size: 12px">
+                  Last updated 3 mins ago
+                </small>
+              </div>
+            </div>
+
+            <div
+              class="col-sm-6 col-md-4 masonry-card"
+              style="
+                background-color: rgb(45, 48, 51);
+                border-radius: 8px;
+                margin-bottom: 15px;
+                break-inside: avoid;
+                display: inline-block;
+                width: 100%;
+                overflow: hidden;
+              "
+            >
+              <div style="padding: 20px">
+                <h5
+                  style="
+                    color: white;
+                    margin: 0 0 10px 0;
+                    font-size: 1.25rem;
+                    font-weight: bold;
+                  "
+                >
+                  Card title
+                </h5>
+                <p
+                  style="
+                    margin: 0 0 10px 0;
+                    font-size: 0.875rem;
+                    color: rgb(222, 226, 230);
+                    line-height: 1.5;
+                  "
+                >
+                  This is another card with title and supporting text below.
+                  This card has some additional content to make it slightly
+                  taller overall.
+                </p>
+                <small style="color: rgb(108, 117, 125); font-size: 12px">
+                  Last updated 3 mins ago
+                </small>
+              </div>
+            </div>
+
+            <div
+              class="col-sm-6 col-md-4 masonry-card"
+              style="
+                background-color: rgb(45, 48, 51);
+                border-radius: 8px;
+                margin-bottom: 15px;
+                break-inside: avoid;
+                display: inline-block;
+                width: 100%;
+                overflow: hidden;
+              "
+            >
+              <div
+                style="
+                  background-color: rgb(108, 117, 125);
+                  height: 200px;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  color: white;
+                  font-size: 1.125rem;
+                "
+              >
+                Image cap
+              </div>
+              <div style="padding: 20px">
+                <h5
+                  style="
+                    color: white;
+                    margin: 0 0 10px 0;
+                    font-size: 1.25rem;
+                    font-weight: bold;
+                  "
+                >
+                  Card title
+                </h5>
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 14px;
+                    color: rgb(222, 226, 230);
+                    line-height: 1.5;
+                  "
+                >
+                  This card has supporting text below as a natural lead-in to
+                  additional content.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="col-sm-6 col-md-4 masonry-card"
+              style="
+                background-color: rgb(45, 48, 51);
+                border-radius: 8px;
+                margin-bottom: 15px;
+                break-inside: avoid;
+                display: inline-block;
+                width: 100%;
+                overflow: hidden;
+                text-align: end;
+              "
+            >
+              <div style="padding: 20px">
+                <blockquote style="margin: 0; padding: 0; border: none">
+                  <p
+                    style="
+                      margin: 0 0 10px 0;
+                      color: rgb(222, 226, 230);
+                      line-height: 1.5;
+                      font-size: 1.25rem;
+                    "
+                  >
+                    A well-known quote, contained in a blockquote element.
+                  </p>
+                  <footer
+                    style="font-size: 0.875rem; color: rgb(108, 117, 125)"
+                  >
+                    — Someone famous in <cite>Source Title</cite>
+                  </footer>
+                </blockquote>
+              </div>
+            </div>
+
+            <div
+              class="col-sm-6 col-md-4 masonry-card"
+              style="
+                background-color: rgba(255, 255, 255, 0.15);
+                border-radius: 8px;
+                margin-bottom: 15px;
+                break-inside: avoid;
+                display: inline-block;
+                width: 100%;
+                overflow: hidden;
+              "
+            >
+              <div
+                style="
+                  background-color: rgba(255, 255, 255, 0.6);
+                  height: 260px;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  justify-content: center;
+                  color: white;
+                  font-size: 1.125rem;
+                "
+              >
+                <a
+                  href="noStyleSheet.html"
+                  style="
+                    color: rgba(0, 0, 0, 0.6);
+                    text-decoration: none;
+                    margin-bottom: 20px;
+                    font-weight: bold;
+                  "
+                  >Go back to No Stylesheet</a
+                >
+                <blockquote style="margin: 0; padding: 0; border: none">
+                  <footer
+                    style="font-size: 0.875rem; color: rgba(0, 0, 0, 0.6)"
+                  >
+                    — 22100157 <cite>김우현</cite>
+                  </footer>
+                </blockquote>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
